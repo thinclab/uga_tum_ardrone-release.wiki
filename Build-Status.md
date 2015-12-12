@@ -1,0 +1,1 @@
+[![Build Status](http://jenkins.ros.org/buildStatus/icon?job=ros-indigo-uga-tum-ardrone_binarydeb_trusty_amd64)](http://jenkins.ros.org/job/ros-indigo-uga-tum-ardrone_binarydeb_trusty_amd64/)
